@@ -1,0 +1,11 @@
+print("Hi, here's a simple way to generate your band name")
+#print("What city did you grow up?")
+city = input("What city did you grow up?\n")
+
+
+#print(city)
+
+pet_name =(input("What is your pet name?\n"))
+
+#print(pet_name)
+print("Your band name could be:\n" +city +" " + pet_name)
